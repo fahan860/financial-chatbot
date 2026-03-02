@@ -1,0 +1,38 @@
+  **📄 Chatbot Prototype Documentation
+
+This chatbot is a simplified financial analysis prototype built in Python.
+It uses predefined financial data from Microsoft, Apple, and Tesla for the fiscal years 2023–2025.
+
+  **How It Works
+
+The chatbot uses a pandas DataFrame to store financial data.
+
+It matches user input with predefined queries using if-else statements.
+
+When a match is found, it retrieves the relevant financial value and returns a formatted response.
+
+If the query is not recognized, the chatbot returns a default message.
+
+  **Predefined Queries
+
+The chatbot can answer:
+
+Microsoft total revenue in 2025
+
+Apple net income in 2025
+
+Tesla operating cash flow in 2024
+
+Microsoft revenue growth from 2024 to 2025
+
+Company with highest revenue in 2025
+
+  **Limitations
+
+The chatbot only responds to exact predefined queries.
+
+It does not use natural language processing.
+
+Data is static and manually entered.
+
+It cannot answer new or dynamic financial questions.
